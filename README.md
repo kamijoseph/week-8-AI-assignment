@@ -119,7 +119,7 @@ Improves delivery speed and supports high-mix/low-volume manufacturing.
 
 ---
 
-## **4. n8n / Make.com Simulation**
+## **4. n8n **
 
 ### **Workflow Architecture**
 
